@@ -4,7 +4,7 @@ An Omeka site can have one or many registered users. This can represent staff of
 
 Plugins can add more roles, as well as more permissions to each role. For example, if you want to encourage comments on your items, you can add the Commenting plugin (which requires the Guest User plugin), which enables the collection form for users to submit their thoughts, and then assign members of your team, based on their user levels, to moderate whatever comments are submitted. 
 
-Logged-out users will not see a public login page anywhere on your public Omeka site; this page is accessed by going to `yourinstallation/admin` in a browser (it automatically resolves to `/admin/user/login`). You can install the Guest User plugint to add a "Login" and "Register" bar to the top of every screen. You can also manually add a login page, or a link to the administrative interface, to your public site if desired. 
+Logged-out users will not see a public login page anywhere on your public Omeka site; this page is accessed by going to `yourinstallation/admin` in a browser (it automatically resolves to `/admin/user/login`). You can install the Guest User plugin to add a "Login" and "Register" bar to the top of every screen. You can also manually add a login page, or a link to the administrative interface, to your public site if desired. 
 
 ## Manage users
 
