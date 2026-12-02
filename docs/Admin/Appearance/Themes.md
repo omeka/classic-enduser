@@ -58,13 +58,15 @@ To select a new theme, find the theme you want among those installed on your Ome
 
 Configure a theme
 ----------------------------------------------------------------
-Configurations let you make choices about the look of your site, including adding a logo and homepage text, managing featured elements, and adding footer text. 
+Configurations let you make choices about the look of your site, including adding a logo and homepage text, managing featured elements, and adding footer text. Each configuration is unique to each theme and will be saved with that theme. That means you need to re-upload a logo for each theme as you test it out. 
 
-The configuration settings you make are unique to each theme and will be saved with that theme. To configure your theme, click the "Configure Theme" button below the theme graphic to customize your site. Each theme has its own way of handling these settings, so be sure to refresh and view the public site to see how your changes look. 
+Note that each theme will have a different optimal size or dimensions for assets such as logos, which may mean you need to generate and save different versions of those images. 
+
+Click the blue "Configure Theme" button under the image of your current theme to customize your site. Each theme has its own way of handling these settings, so be sure to refresh and view the public site to see how your changes look. The configuration page will have guiding text.
 
 ![A screenshot with an arrow pointing to the "Configure Theme" button](../../doc_files/Themeconfigureclick.png "A screenshot with an arrow pointing to the "Configure Theme" button")
 
-Enable your chosen theme and view the configuration page to see if there is guiding text there. While not all themes have the same configuration options, most will have the following two sections: 
+View the configuration page to see if there is guiding text there. While not all themes have the same configuration options, most will have the following two sections: 
 
 ### **Header and Footer** configuration options
 

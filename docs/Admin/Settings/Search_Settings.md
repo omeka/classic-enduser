@@ -10,7 +10,7 @@ Access the Search Settings tab by going to the Settings link in the top navigati
 *Arrows labelled as above point to the tabs.*
 
 ## Search query type
-An Omeka Classic Super Administrator account may specify the type of search query that runs when users interact with the simple search: Keyword, Boolean, or Exact match. 
+An Omeka Classic Super user may specify the type of search query that runs when users interact with the simple search: Keyword, Boolean, or Exact match. 
 
 ![Search settings page, with Search Query Type selection active for Keyword](../../doc_files/SearchQueryType.png)
 *Search settings page, with Search Query Type selection active for Keyword.*

@@ -1,6 +1,6 @@
 # Tags
 
-Tags are keywords or phrases that create links to describe a piece of data. They are non-hierarchical labels that classify your content so that it is easily found - textual metadata values without an associated metadata field. You can add tags to [items](Items.md) and [exhibits](../Plugins/ExhibitBuilder.md).
+Tags are keywords or phrases that describe a piece of data; using the same tag on multiple items can link those resources together. They are non-hierarchical labels that classify your content so that it is easily found - textual metadata values without an associated metadata field. You can add tags to [items](Items.md) and [exhibits](../Plugins/ExhibitBuilder.md).
 
 You can watch the following video to learn more about adding access points to your Omeka items with tags:
 
@@ -30,6 +30,7 @@ Each tag used on your site appears as a unit which gives you the following (per 
 Next, the "Browse Tags" page displays a list of all tags used in your installation. This includes tags that are not currently associated with any items. The list includes options for sorting and searching your tags. 
 
 ### Sort tags
+
 There are four button options for sorting the tags, found above the tag cluster. 
 
 ![Close up of the sort buttons labelled Name, Count, and Date Created. Name is highlighted a slightly darker color than the others and a triangle pointing up indicates the sort is ascending.](../doc_files/tags-sort.png)

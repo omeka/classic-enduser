@@ -11,7 +11,7 @@ When uploading files from your computer, you can select multiple files in one lo
 File types
 -------------------------------------------------------------
 
-Omeka Classic accepts most common files and file types, and can be customized to accept or reject file types of your choice. You may wish to [format your multimedia files](#multimedia-files) according to what can best displayed and streamed in web browsers.
+Omeka Classic accepts most common files and file types, and can be customized to accept or reject file types of your choice. You may wish to [format your multimedia files](#multimedia-files) according to what can best displayed and streamed in web browsers. Often it is browsers that limit your choices, and this is based on an understanding of your community of users and their technologies. 
 
 If you are seeing file-validation errors, please see more information about adjusting the accepted file types and extensions in the [File Validation section of the Security Settings page](../Admin/Settings/Security_Settings.md#file-validation).
 
@@ -71,15 +71,13 @@ To add metadata, click the "Edit" button found to the right of the file name on 
 Alt text
 ----------------------
 
-If a file does not have any metadata, as you can see in the above screenshot, Omeka uses the original filename (and path) as both title and alt text (see below). If the file has information in its Dublin Core Title property, that text will be displayed as the title for that file wherever it appears on the site. 
+[Alternative text (`alt`)](https://webaim.org/techniques/alttext/){target=_blank} is displayed when an image cannot load. This information is also accessible to screen readers and other accessibility tools for the web. Best practices include using plain language to describe the content of the image without embellishment (rather than reiterate something you've already said in text elsewhere on the page). 
 
-[Alternative text (`alt`)](https://webaim.org/techniques/alttext/){target=_blank} is displayed when an image cannot load. This information is also accessible to screen readers and other accessibility tools for the web. Best practices include using plain language to describe the content of the image without embellishment. 
-
-You may input alternative text for individual files by editing the file and drafting the text in the input area to the right of the file metadata. This will load wherever the file and its derivatives are displayed - in the administrative side, as thumbnails in browse and search screens, on the item view page, in exhibits, etc. 
+You may input alt text for individual files by editing the file and drafting the text in the input area to the right of the file metadata. This will load wherever the file and its derivatives are displayed: in the administrative side, as thumbnails in browse and search screens, on the item view page, in exhibits, etc. 
 
 ![The Alt Text field in the file element editing screen, under the "Save" button, in the right-most column.](../doc_files/filesAltText.png "")
 
-You can also configure a default file element to use for alt text for all image tags (that have a metadata value in that element). This is set in the [Appearance Settings](../../Admin/Appearance/Appearance_Settings). This default will be overridden when text is supplied in the "Alt Text" field. 
+You can also configure a default file element to use for alt text for all images (that have a metadata value in that element). This is set in the [Appearance Settings](../../Admin/Appearance/Appearance_Settings). This default will be overridden when text is supplied in the "Alt Text" field. 
 
 Multimedia files
 ------------------------

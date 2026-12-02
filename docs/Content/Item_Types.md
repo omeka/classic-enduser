@@ -10,7 +10,7 @@ You can view the following screencast to learn more about item types:
 Pre-defined item types
 ---------------------------------------------------------
 
-Note that you can see [other definitions and comments about these types on the Dublin Core website](https://www.dublincore.org/specifications/dublin-core/dcmi-terms/#section-7){target=_blank}.
+You can see [other definitions and comments about these types on the Dublin Core website](https://www.dublincore.org/specifications/dublin-core/dcmi-terms/#section-7){target=_blank}.
 
 The following are the item types and descriptions included with every installation of Omeka Classic:
 
@@ -43,7 +43,7 @@ You can edit existing item types to modify their metadata fields.
 
 ![Editing the item type “Text”](../doc_files/itemTypeEdit.png "Editing the item type “Text”")
 
-While it is possible to delete existing item types using the "Delete" button on the "Browse Item Types" page, we recommend that you do not delete the predefined item types; it may cause problems should you ever want to export data, or import from another Omeka install. Rather, you should create an alternate, more customized item type and use that in your installation instead.
+While it is possible to delete existing item types using the "Delete" button on the "Browse Item Types" page, we recommend that you do not delete the predefined item types; it may cause problems should you ever want to export data, or import from another Omeka installation. Rather, you should create an alternate, more customized item type and use that in your installation instead.
 
 Create a new item type
 --------------------------------------------------------------
@@ -55,7 +55,7 @@ Each item Type must have a **Name**, which must be unique. You can also add a **
 
 ## Create and add elements
 
-Your item types provide sets of elements for your items - specific metadata fields that allow you to describe your items according to their categories (formats, or other types that you design). You can review existing metadata fields on the [Item Type Elements](../Admin/Settings/Item_Type_Elements.md) page.
+Your item types provide sets of elements for your items: specific metadata fields that allow you to describe your items according to their categories (formats, or other types that you design). You can review existing metadata fields on the [Item Type Elements](../Admin/Settings/Item_Type_Elements.md) page.
 
 When adding elements to item types, there are two options: add an existing element or create a new one. You can do this to the default item types and to any that you create.
 
@@ -131,7 +131,7 @@ All of these elements can be deleted, modified, or attached to new or existing i
 1. In the Add Element block, select the **Existing** option.
 1. Click the "Add Element" button below. You will see a new block created above this block, with a "Select Below" dropdown menu. 
 ![Add element block](../doc_files/itemTypeAddElm.png "Add element block")
-1. In the element block that is created, select the desired element from the dropdown list. All available elements are displayed alphabetically - not sorted by element set.
+1. In the element block that is created, select the desired element from the dropdown list. All available elements are displayed alphabetically, and are not sorted by element set.
 ![Element block with dropdown list opened](../doc_files/itemTypeExistElm.png "Element block with dropdown list opened")
 
 ### Add a new element to an item type
