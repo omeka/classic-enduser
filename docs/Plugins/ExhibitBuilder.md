@@ -40,7 +40,7 @@ There is an option to select a **theme** for the exhibit (see below).
 
 The "**Use Summary Page**" checkbox allows you to decide whether or not to start your exhibit with a summary page. An exhibit summary page displays the exhibit description, credits, and shows the full table of contents of all its pages. If this box is unchecked, site visitors will start on the first page of the exhibit.
 
-The field below is **Summary Page Template**, which allows you to choose a template for that summary page, if your theme offers one. Note that this dropdown will not populate when you first add an exhibit; you need to chose a theme, save the page, and then navigate to this field to see available templates. It will only show "Default" and no dropdown until an applicable theme is chosen and the page is saved. 
+The field below is **Summary Page Template**, which allows you to choose a template for that summary page, if your current theme offers one. Note that this dropdown may not populate when you first add an exhibit. A new exhibit will use your site's current theme, which may not have any templates to offer here. You need to choose another theme, save the page, and then navigate to this field to see available templates. It will only show "Default" and no dropdown until an applicable theme is chosen and the page is saved. 
 
 Choose a **Cover Image** from your items' files to represent the exhibit on browse pages and elsewhere on your site. This thumbnail must be from an existing item, and will be the first file on that item. 
 
@@ -54,9 +54,9 @@ By default, your exhibits will display using the same theme as the rest of the s
 
 If you select an option other than "Current Public Theme" for your exhibit, you can configure the theme settings for the exhibit by clicking the "Configure" button that appears next to the dropdown.
 
-This theme configuration will show any settings that had previously been chosen at the site level or for other exhibits. This makes it easier to keep your exhibits looking consistent. If you make a change to the theme settings on this page, it will be applied to every exhibit using this theme. 
+This theme configuration will show any settings that have previously been chosen at the site level or for other exhibits. This makes it easier to keep your exhibits looking consistent. If you make a change to the theme settings on this page, it will be applied to every exhibit using this theme. 
 
-If you wish this exhibit theme to more closely match the theme used on the rest of your site, you will need to manually upload the same or similar logo and header image (depending on the theme's required image dimensions). You can copy over your general footer text and site copyright information if desired. Or you can set up these options specific to the exhibits portion of your site.
+If you wish this exhibit theme to more closely match the theme used on the rest of your site, you need to upload the same or similar logo and header image (depending on the theme's required image dimensions). You can copy over your general footer text and site copyright information if desired. Or you can set up this theme in ways specific to the exhibits portion of your site.
 
 If you have clicked "Configure" and end up on the theme settings page, saving these changes will return you back to the exhibit editing screen you were on earlier. Other changes you may have made to that page will have been saved. 
 
@@ -83,7 +83,7 @@ Exhibit Builder (as of version 3.11.1) allows themes to offer page templates, wh
 
 ![Page Layout Options, filled out with examples](../doc_files/plugin_images/eb_pageLayout.png)
 
-- **Template**: A dropdown, that defaults to "Default", but can contain options offered by the exhibit's chosen theme. See the theme's documentation for more information.  
+- **Template**: Page templates are added by your chosen exhibit theme. If your theme offers no templates to choose from, this will show "Default" and no dropdown. If there is a dropdown, you can select a template and view the public page to see what it does. See your theme's documentation for more information.
 - **Class**: A text field where you can enter in CSS classes to apply to the whole page (on the `body` tag). Enter multiple classes separated by spaces, such as "full-width beige". The corresponding CSS can be entered into the [CSS Editor plugin](csseditor.md)'s configuration screen. 
 
 ### Organize pages
@@ -98,7 +98,7 @@ You can also delete pages from the "Edit Exhibit" page through a two-step proces
 
 Pages are built with smaller content units called "blocks". There are five blocks included with this plugin: item(s) with text, an item gallery, a text-only block, a file-only block, and a carousel that rotates through multiple files. 
 
-Some plugins, such as [Geolocation](Geolocation.md) and [Exhibit Image Annotation](ExhibitImageAnnotation.md), will create additional block types which you can select when building a page.
+Some plugins, such as [Geolocation](Geolocation.md) and [Exhibit Image Annotation](ExhibitImageAnnotation.md), will create additional block types that you can select when building a page.
 
 Where an item's file is used in an exhibit, the file will appear on the public page with a link back to the full item view page. Be aware that this will cause the site visitor to move away from your exhibit, and away from the exhibit's specific theme, into the theme and look of your general site. 
 
@@ -171,10 +171,10 @@ The following styling options are available:
 
 - **Template**: Block templates are added by your chosen exhibit theme. If your theme offers no templates to choose from, this will show "Default" and no dropdown. If there is a dropdown, you can select a template and view the public page to see what it does. See your theme's documentation for more information.
 - **Class**: Enter in one or more CSS classes to be added to the block's `div`. Enter multiple classes separated by spaces, such as "full-width beige". The corresponding CSS can be entered into the [CSS Editor plugin](csseditor.md)'s configuration screen. 
-- **Alignment**: Set an alignment for the block as a whole within its container `div` (left, right, or center). You can also set alignment for all the text within the block (left, right, center, or justify). Leave as "Default" to inherit from the rest of the page. 
+- **Alignment**: Set an alignment for the block as a whole within its container `div` (left, right, or center). You can also set alignment for all the text within the block (left, right, center, or justify), not including captions. Leave as "Default" to inherit from the rest of the page. 
 - **Size**: Set a maximum width and a minimum height for this block. 
-- **Padding**: Add padding to the inside of this block, which will not change the size of the block but will have an effect on the contents. You can set one, or some, or all of these values: top, right, bottom, and left. 
-- **Background Color**: Set a value for the `background-color` of this block. You can enter in a hexadecimal value (such as #121212 or #eee), or a word such as "blue". 
+- **Padding**: Add padding to the inside of this block. You can set one, or some, or all of these values: top, right, bottom, and left. 
+- **Background Color**: Set a value for the `background-color` of this block. You can enter in a hexadecimal value (such as `#121212` or `#eee`). 
 
 ![Block Layout Options as described above. The fields have all been filled out with valid entries.](../doc_files/plugin_images/eb_blockLayoutOptions.png)
 
