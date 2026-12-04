@@ -36,11 +36,11 @@ On the "Add Exhibit" page, there are two sections. The first is "Exhibit Metadat
 -   **Description**: An introduction or overview for the exhibit. This section appears on the summary page of the exhibit. 
 -   **Tags**: Keywords or themes that allow site visitors to browse through your exhibits. These will appear on the "Browse Exhibits" page of your site. 
 
-There is an option to select a **theme** for the exhibit (see below). 
+There is an option to select a **Theme** for the exhibit (see below). 
 
-The "**Use Summary Page**" checkbox allows you to decide whether or not to start your exhibit with a summary page. An exhibit summary page displays the exhibit description, credits, and shows the full table of contents of all its pages. If this box is unchecked, site visitors will start on the first page of the exhibit.
+The **Use Summary Page** checkbox allows you to decide whether or not to start your exhibit with a summary page. An exhibit summary page displays the exhibit description, credits, and shows the full table of contents of all its pages. If this box is unchecked, site visitors will start on the first page of the exhibit.
 
-The field below is **Summary Page Template**, which allows you to choose a template for that summary page, if your current theme offers one. Note that this dropdown may not populate when you first add an exhibit. A new exhibit will use your site's current theme, which may not have any templates to offer here. You need to choose another theme, save the page, and then navigate to this field to see available templates. It will only show "Default" and no dropdown until an applicable theme is chosen and the page is saved. 
+The field below is **Summary Page Template**, which allows you to choose a template for that summary page, if your current theme offers one (see below). Note that this dropdown may not populate when you first add an exhibit. A new exhibit will use your site's current theme, which may not have any templates to offer here. You can choose another theme, save the page, and then navigate to this field to see available templates. It will only show "Default" and no dropdown until an applicable theme is chosen and the page is saved. 
 
 Choose a **Cover Image** from your items' files to represent the exhibit on browse pages and elsewhere on your site. This thumbnail must be from an existing item, and will be the first file on that item. 
 
@@ -60,8 +60,9 @@ If you wish this exhibit theme to more closely match the theme used on the rest 
 
 If you have clicked "Configure" and end up on the theme settings page, saving these changes will return you back to the exhibit editing screen you were on earlier. Other changes you may have made to that page will have been saved. 
 
-!!! note
-	Themes in Omeka Classic can now offer templates for the design elements of your exhibits. This includes templates for exhibit pages, the summary page, and for individual blocks on each page. These templates are stylistic modifications to the baseline look of each element. See each theme for more information about whether it includes templates. 
+#### Templates
+
+Themes in Omeka Classic (as of Exhibit Builder version 3.11.1) can offer templates for the design elements of your exhibits. These templates are stylistic modifications to the baseline look of each element, including rearranging the layout. This includes templates for exhibit pages, the summary page, and for individual blocks on each page. See each theme for information about whether it includes templates. 
 
 ## Add pages
 
@@ -79,11 +80,9 @@ Once on the "Add Page" screen, add the following:
 
 ### Page Layout Options
 
-Exhibit Builder (as of version 3.11.1) allows themes to offer page templates, which can rearrange the usual page content and offer more options for navigation and display. 
-
 ![Page Layout Options, filled out with examples](../doc_files/plugin_images/eb_pageLayout.png)
 
-- **Template**: Page templates are added by your chosen exhibit theme. If your theme offers no templates to choose from, this will show "Default" and no dropdown. If there is a dropdown, you can select a template and view the public page to see what it does. See your theme's documentation for more information.
+- **Template**: Exhibit Builder (as of version 3.11.1) allows themes to offer page templates, which can rearrange the usual page content and change the design. Page templates are added by your chosen exhibit theme. If your theme offers no templates to choose from, this will show "Default" and no dropdown. If there is a dropdown, you can select a template and view the public page to see what it does. See your theme's documentation for more information.
 - **Class**: A text field where you can enter in CSS classes to apply to the whole page (on the `body` tag). Enter multiple classes separated by spaces, such as "full-width beige". The corresponding CSS can be entered into the [CSS Editor plugin](csseditor.md)'s configuration screen. 
 
 ### Organize pages
